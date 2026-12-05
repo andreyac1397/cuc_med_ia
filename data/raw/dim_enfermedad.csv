@@ -1,0 +1,840 @@
+disease_key,disease_raw_variantes,fuentes,en_A,en_B,en_C,en_D,en_E,tiene_sintomas,tiene_descripcion,tiene_precaucion,tiene_dieta,tiene_medicacion,tiene_ejercicio,tiene_perfil
+(vertigo)paroymsalpositionalvertigo,"[""(vertigo) Paroymsal  Positional Vertigo""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+abdominalaorticaneurysm,"[""abdominal aortic aneurysm""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+abdominalhernia,"[""abdominal hernia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+abscessofnose,"[""abscess of nose""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+abscessofthelung,"[""abscess of the lung""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+abscessofthepharynx,"[""abscess of the pharynx""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+acanthosisnigricans,"[""acanthosis nigricans""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+acariasis,"[""acariasis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+achalasia,"[""achalasia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+acne,"[""Acne"", ""acne""]",A_disease_symptom_prediction|C_diseases_symptoms_augmented|D_patient_profile,True,False,True,True,False,True,True,True,False,False,False,True
+actinickeratosis,"[""Actinic Keratosis"", ""Actinic keratosis"", ""actinic keratosis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+acutebronchiolitis,"[""Acute Bronchiolitis"", ""Acute bronchiolitis"", ""acute bronchiolitis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+acutebronchitis,"[""Acute Bronchitis"", ""Acute bronchitis"", ""acute bronchitis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+acutebronchospasm,"[""Acute Bronchospasm"", ""Acute bronchospasm"", ""acute bronchospasm""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+acutefattyliverofpregnancy(aflp),"[""acute fatty liver of pregnancy (aflp)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+acuteglaucoma,"[""acute glaucoma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+acutekidneyinjury,"[""Acute Kidney Injury"", ""Acute kidney injury"", ""acute kidney injury""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+acuteotitismedia,"[""acute otitis media""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+acutepancreatitis,"[""Acute Pancreatitis"", ""Acute pancreatitis"", ""acute pancreatitis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+acuterespiratorydistresssyndrome(ards),"[""acute respiratory distress syndrome (ards)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+acutesinusitis,"[""Acute Sinusitis"", ""Acute sinusitis"", ""acute sinusitis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+acutestressreaction,"[""acute stress reaction""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+adhesivecapsulitisoftheshoulder,"[""adhesive capsulitis of the shoulder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+adjustmentreaction,"[""adjustment reaction""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+adrenaladenoma,"[""adrenal adenoma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+adrenalcancer,"[""adrenal cancer""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+aids,"[""AIDS""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+alcoholabuse,"[""alcohol abuse""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+alcoholichepatitis,"[""Alcoholic hepatitis""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+alcoholicliverdisease,"[""alcoholic liver disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+alcoholintoxication,"[""alcohol intoxication""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+alcoholwithdrawal,"[""alcohol withdrawal""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+allergicrhinitis,"[""Allergic Rhinitis""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+allergy,"[""Allergy"", ""allergy""]",A_disease_symptom_prediction|B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,True,True,True,False,True,True,True,True,True,True,True,False
+allergytoanimals,"[""allergy to animals""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+alopecia,"[""alopecia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+alzheimer'sdisease,"[""Alzheimer's Disease""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+alzheimerdisease,"[""alzheimer disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+amblyopia,"[""amblyopia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+amyloidosis,"[""amyloidosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+amyotrophiclateralsclerosis(als),"[""amyotrophic lateral sclerosis (als)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+analfissure,"[""anal fissure""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+analfistula,"[""anal fistula""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+anemia,"[""Anemia"", ""anemia""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+anemiaduetochronickidneydisease,"[""anemia due to chronic kidney disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+anemiaduetomalignancy,"[""anemia due to malignancy""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+anemiaofchronicdisease,"[""anemia of chronic disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+angina,"[""Angina"", ""angina""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+ankylosingspondylitis,"[""ankylosing spondylitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+anxiety,"[""Anxiety"", ""anxiety""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+anxietydisorders,"[""Anxiety Disorders""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+aorticvalvedisease,"[""aortic valve disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+aphakia,"[""aphakia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+aphthousulcer,"[""aphthous ulcer""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+aplasticanemia,"[""aplastic anemia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+appendicitis,"[""Appendicitis"", ""appendicitis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,False,True,True,True,True,True,True,True,True,True,True,True
+arrhythmia,"[""arrhythmia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+arthritis,"[""Arthritis""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+arthritisofthehip,"[""Arthritis of the Hip"", ""Arthritis of the hip"", ""arthritis of the hip""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+ascendingcholangitis,"[""ascending cholangitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+aspergersyndrome,"[""asperger syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+aspergillosis,"[""aspergillosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+asthma,"[""Asthma"", ""asthma""]",B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,False,True,True,True,True,True,True,True,True,True,True,True
+astigmatism,"[""astigmatism""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+atelectasis,"[""atelectasis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+atherosclerosis,"[""Atherosclerosis""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+athlete'sfoot,"[""athlete's foot""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+atonicbladder,"[""atonic bladder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+atrialfibrillation,"[""atrial fibrillation""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+atrialflutter,"[""atrial flutter""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+atrophicskincondition,"[""atrophic skin condition""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+atrophicvaginitis,"[""atrophic vaginitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+atrophyofthecorpuscavernosum,"[""atrophy of the corpus cavernosum""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+attentiondeficithyperactivitydisorder(adhd),"[""attention deficit hyperactivity disorder (adhd)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+autism,"[""autism""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+autismspectrumdisorder(asd),"[""Autism Spectrum Disorder (ASD)""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+autonomicnervoussystemdisorder,"[""autonomic nervous system disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+avascularnecrosis,"[""avascular necrosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+balanitis,"[""balanitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+bellpalsy,"[""bell palsy""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+benignkidneycyst,"[""benign kidney cyst""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+benignparoxysmalpositionalvertical(bppv),"[""benign paroxysmal positional vertical (bppv)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+benignprostatichyperplasia(bph),"[""Benign Prostatic Hyperplasia (BPH)"", ""Benign prostatic hyperplasia (BPH)"", ""benign prostatic hyperplasia (bph)""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+benignvaginaldischarge(leukorrhea),"[""benign vaginal discharge (leukorrhea)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+bipolardisorder,"[""Bipolar Disorder"", ""bipolar disorder""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+birthtrauma,"[""birth trauma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+bladdercancer,"[""Bladder Cancer"", ""bladder cancer""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+bladderdisorder,"[""bladder disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+bladderobstruction,"[""bladder obstruction""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+blepharitis,"[""blepharitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+blepharospasm,"[""blepharospasm""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+bonecancer,"[""bone cancer""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+bonedisorder,"[""bone disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+bonespurofthecalcaneous,"[""bone spur of the calcaneous""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+brachialneuritis,"[""Brachial Neuritis"", ""Brachial neuritis"", ""brachial neuritis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+braincancer,"[""brain cancer""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+braintumor,"[""Brain Tumor""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+breastcancer,"[""Breast Cancer"", ""breast cancer""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+breastcyst,"[""breast cyst""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+breastinfection(mastitis),"[""breast infection (mastitis)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+brokentooth,"[""broken tooth""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+bronchialasthma,"[""Bronchial Asthma""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+bronchitis,"[""Bronchitis""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+bunion,"[""bunion""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+burn,"[""burn""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+bursitis,"[""Bursitis"", ""bursitis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+callus,"[""callus""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+carbonmonoxidepoisoning,"[""carbon monoxide poisoning""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+carcinoidsyndrome,"[""carcinoid syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+cardiacarrest,"[""cardiac arrest""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+cardiomyopathy,"[""cardiomyopathy""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+carpaltunnelsyndrome,"[""Carpal Tunnel Syndrome"", ""Carpal tunnel syndrome"", ""carpal tunnel syndrome""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+cataract,"[""cataract""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+cataracts,"[""Cataracts""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+catscratchdisease,"[""cat scratch disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+celiacdisease,"[""celiac disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+cellulitisorabscessofmouth,"[""cellulitis or abscess of mouth""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+centralatherosclerosis,"[""central atherosclerosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+centralretinalarteryorveinocclusion,"[""central retinal artery or vein occlusion""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+cerebraledema,"[""cerebral edema""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+cerebralpalsy,"[""Cerebral Palsy"", ""cerebral palsy""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+cervicalcancer,"[""cervical cancer""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+cervicaldisorder,"[""cervical disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+cervicalspondylosis,"[""Cervical spondylosis""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+cervicitis,"[""cervicitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+chalazion,"[""chalazion""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+chickenpox,"[""Chicken pox"", ""Chickenpox"", ""chickenpox""]",A_disease_symptom_prediction|C_diseases_symptoms_augmented|D_patient_profile,True,False,True,True,False,True,True,True,False,False,False,True
+chlamydia,"[""chlamydia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+cholecystitis,"[""Cholecystitis"", ""cholecystitis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,False,True,True,True,True,True,True,True,True,True,True,True
+choledocholithiasis,"[""choledocholithiasis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+cholera,"[""Cholera""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+cholesteatoma,"[""cholesteatoma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+chondromalaciaofthepatella,"[""chondromalacia of the patella""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+chorioretinitis,"[""chorioretinitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+chronicbackpain,"[""Chronic Back Pain"", ""Chronic back pain"", ""chronic back pain""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+chroniccholestasis,"[""Chronic cholestasis""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+chronicconstipation,"[""Chronic Constipation"", ""Chronic constipation"", ""chronic constipation""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+chronicglaucoma,"[""chronic glaucoma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+chronicinflammatorydemyelinatingpolyneuropathy(cidp),"[""chronic inflammatory demyelinating polyneuropathy (cidp)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+chronickidneydisease,"[""Chronic Kidney Disease"", ""chronic kidney disease""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+chronickneepain,"[""chronic knee pain""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+chronicobstructivepulmonary...,"[""Chronic Obstructive Pulmonary...""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+chronicobstructivepulmonarydisease(copd),"[""Chronic Obstructive Pulmonary Disease (COPD)"", ""Chronic obstructive pulmonary disease (COPD)"", ""chronic obstructive pulmonary disease (copd)""]",B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,False,True,True,True,True,True,True,False,True,True,True,True
+chronicotitismedia,"[""chronic otitis media""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+chronicpaindisorder,"[""chronic pain disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+chronicpancreatitis,"[""chronic pancreatitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+chronicrheumaticfever,"[""chronic rheumatic fever""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+chronicsinusitis,"[""chronic sinusitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+chroniculcer,"[""chronic ulcer""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+cirrhosis,"[""Cirrhosis"", ""cirrhosis""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+coagulation(bleeding)disorder,"[""coagulation (bleeding) disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+coldsore,"[""cold sore""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+colonicpolyp,"[""colonic polyp""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+colorectalcancer,"[""Colorectal Cancer"", ""colorectal cancer""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+commoncold,"[""Common Cold"", ""Common cold"", ""common cold""]",A_disease_symptom_prediction|B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,True,True,True,True,True,True,True,True,True,True,True,True
+complexregionalpainsyndrome,"[""Complex Regional Pain Syndrome"", ""Complex regional pain syndrome"", ""complex regional pain syndrome""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+concussion,"[""Concussion"", ""concussion""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+conductdisorder,"[""conduct disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+conductivehearingloss,"[""conductive hearing loss""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+congenitalheartdefect,"[""congenital heart defect""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+congenitalmalformationsyndrome,"[""congenital malformation syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+conjunctivitis,"[""Conjunctivitis"", ""conjunctivitis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+conjunctivitis(pinkeye),"[""Conjunctivitis (Pink Eye)""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+conjunctivitisduetoallergy,"[""Conjunctivitis Due to Allergy"", ""Conjunctivitis due to allergy"", ""conjunctivitis due to allergy""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+conjunctivitisduetobacteria,"[""conjunctivitis due to bacteria""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+conjunctivitisduetovirus,"[""conjunctivitis due to virus""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+connectivetissuedisorder,"[""connective tissue disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+contactdermatitis,"[""Contact Dermatitis"", ""Contact dermatitis"", ""contact dermatitis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+conversiondisorder,"[""conversion disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+copd,"[""COPD""]",E_info_complementaria,False,False,False,False,True,False,False,True,False,False,False,False
+corneainfection,"[""Cornea Infection"", ""Cornea infection"", ""cornea infection""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+cornealabrasion,"[""corneal abrasion""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+cornealdisorder,"[""corneal disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+coronaryarterydisease,"[""Coronary Artery Disease""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+coronaryatherosclerosis,"[""coronary atherosclerosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+cranialnervepalsy,"[""cranial nerve palsy""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+crohn'sdisease,"[""Crohn's Disease""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+crohndisease,"[""crohn disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+croup,"[""Croup"", ""croup""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+crushinginjury,"[""crushing injury""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+cryptococcosis,"[""cryptococcosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+cryptorchidism,"[""cryptorchidism""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+cushingsyndrome,"[""cushing syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+cysticercosis,"[""cysticercosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+cysticfibrosis,"[""Cystic Fibrosis"", ""cystic fibrosis""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+cystitis,"[""Cystitis"", ""cystitis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+cystoftheeyelid,"[""cyst of the eyelid""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+decubitusulcer,"[""decubitus ulcer""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+deepveinthrombosis(dvt),"[""deep vein thrombosis (dvt)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+degenerativediscdisease,"[""Degenerative Disc Disease"", ""Degenerative disc disease"", ""degenerative disc disease""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+delirium,"[""delirium""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+dementia,"[""Dementia"", ""dementia""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+dengue,"[""Dengue""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+denguefever,"[""Dengue Fever"", ""dengue fever""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+dentalcaries,"[""Dental Caries"", ""Dental caries"", ""dental caries""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+depression,"[""Depression"", ""depression""]",B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,False,True,True,True,True,True,True,True,True,True,True,True
+dequervaindisease,"[""de quervain disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+dermatitisduetosunexposure,"[""dermatitis due to sun exposure""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+developmentaldisability,"[""Developmental Disability"", ""Developmental disability"", ""developmental disability""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+deviatednasalseptum,"[""deviated nasal septum""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+diabetes,"[""Diabetes"", ""Diabetes "", ""diabetes""]",A_disease_symptom_prediction|C_diseases_symptoms_augmented|D_patient_profile,True,False,True,True,False,True,True,True,False,False,False,True
+diabetesinsipidus,"[""diabetes insipidus""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+diabeticketoacidosis,"[""diabetic ketoacidosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+diabetickidneydisease,"[""diabetic kidney disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+diabeticperipheralneuropathy,"[""diabetic peripheral neuropathy""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+diabeticretinopathy,"[""diabetic retinopathy""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+diaperrash,"[""Diaper Rash"", ""Diaper rash"", ""diaper rash""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+dimorphichemmorhoids(piles),"[""Dimorphic hemmorhoids(piles)"", ""Dimorphic hemorrhoids(piles)""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+dislocationoftheankle,"[""dislocation of the ankle""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+dislocationoftheelbow,"[""dislocation of the elbow""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+dislocationofthefinger,"[""dislocation of the finger""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+dislocationofthefoot,"[""dislocation of the foot""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+dislocationofthehip,"[""dislocation of the hip""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+dislocationoftheknee,"[""dislocation of the knee""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+dislocationofthepatella,"[""dislocation of the patella""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+dislocationoftheshoulder,"[""dislocation of the shoulder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+dislocationofthevertebra,"[""dislocation of the vertebra""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+dislocationofthewrist,"[""dislocation of the wrist""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+dissociativedisorder,"[""dissociative disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+diverticulitis,"[""Diverticulitis"", ""diverticulitis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,False,True,True,True,True,True,True,True,True,True,True,True
+diverticulosis,"[""diverticulosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+downsyndrome,"[""Down Syndrome"", ""down syndrome""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+drugabuse,"[""drug abuse""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+drugabuse(barbiturates),"[""drug abuse (barbiturates)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+drugabuse(cocaine),"[""drug abuse (cocaine)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+drugabuse(methamphetamine),"[""drug abuse (methamphetamine)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+drugabuse(opioids),"[""drug abuse (opioids)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+drugpoisoningduetomedication,"[""drug poisoning due to medication""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+drugreaction,"[""Drug Reaction"", ""Drug reaction"", ""drug reaction""]",A_disease_symptom_prediction|B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,True,True,True,False,True,True,True,True,True,True,True,False
+drugwithdrawal,"[""drug withdrawal""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+dryeyeofunknowncause,"[""dry eye of unknown cause""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+dumpingsyndrome,"[""dumping syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+dyshidrosis,"[""dyshidrosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+dysthymicdisorder,"[""dysthymic disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+eardrumdamage,"[""Ear Drum Damage"", ""Ear drum damage"", ""ear drum damage""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+earwaximpaction,"[""ear wax impaction""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+eatingdisorder,"[""eating disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+"eatingdisorders(anorexia,...","[""Eating Disorders (Anorexia,...""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+ebolavirus,"[""Ebola Virus""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+ectopicpregnancy,"[""ectopic pregnancy""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+ectropion,"[""ectropion""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+eczema,"[""Eczema"", ""eczema""]",B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,False,True,True,True,True,True,True,True,True,True,True,True
+edwardsyndrome,"[""edward syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+emphysema,"[""emphysema""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+empyema,"[""empyema""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+encephalitis,"[""encephalitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+endocarditis,"[""endocarditis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+endometrialcancer,"[""endometrial cancer""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+endometrialhyperplasia,"[""endometrial hyperplasia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+endometriosis,"[""Endometriosis"", ""endometriosis""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+endophthalmitis,"[""endophthalmitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+envenomationfromspideroranimalbite,"[""envenomation from spider or animal bite""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+ependymoma,"[""ependymoma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+epididymitis,"[""epididymitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+epiduralhemorrhage,"[""epidural hemorrhage""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+epilepsy,"[""Epilepsy"", ""epilepsy""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+erectiledysfunction,"[""erectile dysfunction""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+erythemamultiforme,"[""erythema multiforme""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+esophagealcancer,"[""Esophageal Cancer"", ""esophageal cancer""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+esophagealvarices,"[""esophageal varices""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+esophagitis,"[""Esophagitis"", ""esophagitis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+essentialtremor,"[""essential tremor""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+eustachiantubedysfunction(eardisorder),"[""Eustachian Tube Dysfunction (Ear Disorder)"", ""Eustachian tube dysfunction (ear disorder)"", ""eustachian tube dysfunction (ear disorder)""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+extrapyramidaleffectofdrugs,"[""extrapyramidal effect of drugs""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+eyealignmentdisorder,"[""eye alignment disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+factitiousdisorder,"[""factitious disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+femalegenitaliainfection,"[""female genitalia infection""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+femaleinfertilityofunknowncause,"[""female infertility of unknown cause""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fetalalcoholsyndrome,"[""fetal alcohol syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fibroadenoma,"[""fibroadenoma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fibrocysticbreastdisease,"[""fibrocystic breast disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fibromyalgia,"[""Fibromyalgia"", ""fibromyalgia""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+flatfeet,"[""flat feet""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+floaters,"[""floaters""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+flu,"[""flu""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fluidoverload,"[""fluid overload""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+folatedeficiency,"[""folate deficiency""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+foodallergy,"[""food allergy""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+foreignbodyintheear,"[""foreign body in the ear""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+foreignbodyintheeye,"[""foreign body in the eye""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+foreignbodyinthegastrointestinaltract,"[""foreign body in the gastrointestinal tract""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+foreignbodyinthenose,"[""foreign body in the nose""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+foreignbodyinthethroat,"[""foreign body in the throat""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+foreignbodyinthevagina,"[""foreign body in the vagina""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fractureoftheankle,"[""fracture of the ankle""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fractureofthearm,"[""fracture of the arm""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fractureofthefacialbones,"[""fracture of the facial bones""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fractureofthefinger,"[""fracture of the finger""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fractureofthefoot,"[""fracture of the foot""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fractureofthehand,"[""fracture of the hand""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fractureofthejaw,"[""fracture of the jaw""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fractureoftheleg,"[""fracture of the leg""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fractureoftheneck,"[""fracture of the neck""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fractureofthepatella,"[""fracture of the patella""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fractureofthepelvis,"[""fracture of the pelvis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fractureoftherib,"[""fracture of the rib""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fractureoftheshoulder,"[""fracture of the shoulder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fractureoftheskull,"[""fracture of the skull""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fractureofthevertebra,"[""fracture of the vertebra""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+friedrichataxia,"[""friedrich ataxia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+frostbite,"[""frostbite""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+fungalinfection,"[""Fungal infection""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+fungalinfectionofthehair,"[""Fungal Infection of the Hair"", ""Fungal infection of the hair"", ""fungal infection of the hair""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+fungalinfectionoftheskin,"[""fungal infection of the skin""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+g6pdenzymedeficiency,"[""g6pd enzyme deficiency""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+galactorrheaofunknowncause,"[""galactorrhea of unknown cause""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+gallstone,"[""Gallstone"", ""gallstone""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+ganglioncyst,"[""ganglion cyst""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+gasgangrene,"[""gas gangrene""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+gastritis,"[""gastritis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+gastroduodenalulcer,"[""gastroduodenal ulcer""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+gastroenteritis,"[""Gastroenteritis""]",A_disease_symptom_prediction|D_patient_profile,True,False,False,True,False,True,True,True,False,False,False,True
+gastroesophagealrefluxdisease(gerd),"[""gastroesophageal reflux disease (gerd)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+gastrointestinalhemorrhage,"[""Gastrointestinal Hemorrhage"", ""Gastrointestinal hemorrhage"", ""gastrointestinal hemorrhage""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+gastroparesis,"[""gastroparesis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+genitalherpes,"[""genital herpes""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+gerd,"[""GERD""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+gestationaldiabetes,"[""gestational diabetes""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+glaucoma,"[""Glaucoma"", ""glaucoma""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+glucocorticoiddeficiency,"[""glucocorticoid deficiency""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+goiter,"[""goiter""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+gonorrhea,"[""gonorrhea""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+gout,"[""Gout"", ""gout""]",B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,False,True,True,True,True,True,True,True,True,True,True,True
+granulomainguinale,"[""granuloma inguinale""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+gravesdisease,"[""graves disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+guillainbarresyndrome,"[""guillain barre syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+gumdisease,"[""Gum Disease"", ""Gum disease"", ""gum disease""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+gynecomastia,"[""gynecomastia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hammertoe,"[""hammer toe""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hashimotothyroiditis,"[""hashimoto thyroiditis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+headacheafterlumbarpuncture,"[""headache after lumbar puncture""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+headandneckcancer,"[""head and neck cancer""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+headinjury,"[""head injury""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+heartattack,"[""Heart Attack"", ""Heart attack"", ""heart attack""]",A_disease_symptom_prediction|B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,True,True,True,False,True,True,True,True,True,True,True,False
+heartblock,"[""heart block""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+heartcontusion,"[""heart contusion""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+heartfailure,"[""Heart Failure"", ""Heart failure"", ""heart failure""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+heatexhaustion,"[""heat exhaustion""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+heatstroke,"[""heat stroke""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hemangioma,"[""hemangioma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hemarthrosis,"[""hemarthrosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hematoma,"[""hematoma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hemiplegia,"[""hemiplegia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hemochromatosis,"[""hemochromatosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hemolyticanemia,"[""hemolytic anemia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hemophilia,"[""Hemophilia"", ""hemophilia""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+hemorrhoids,"[""Hemorrhoids"", ""hemorrhoids""]",B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,False,True,True,True,True,True,True,True,True,True,True,True
+hepaticencephalopathy,"[""hepatic encephalopathy""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hepatitis,"[""Hepatitis""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+hepatitisa,"[""hepatitis A""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+hepatitisb,"[""Hepatitis B""]",A_disease_symptom_prediction|D_patient_profile,True,False,False,True,False,True,True,True,False,False,False,True
+hepatitisc,"[""Hepatitis C""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+hepatitisd,"[""Hepatitis D""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+hepatitisduetoatoxin,"[""hepatitis due to a toxin""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hepatitise,"[""Hepatitis E""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+herniateddisk,"[""Herniated Disk"", ""Herniated disk"", ""herniated disk""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+herpangina,"[""herpangina""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hiatalhernia,"[""Hiatal Hernia"", ""Hiatal hernia"", ""hiatal hernia""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+hidradenitissuppurativa,"[""hidradenitis suppurativa""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+highbloodpressure,"[""high blood pressure""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hirschsprungdisease,"[""hirschsprung disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hirsutism,"[""hirsutism""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+histoplasmosis,"[""histoplasmosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hiv/aids,"[""HIV/AIDS""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+hormonedisorder,"[""hormone disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hpv,"[""hpv""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+humanimmunodeficiencyvirusinfection(hiv),"[""human immunodeficiency virus infection (hiv)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+huntingtondisease,"[""huntington disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hydatidiformmole,"[""hydatidiform mole""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hydroceleofthetesticle,"[""hydrocele of the testicle""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hydrocephalus,"[""hydrocephalus""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hydronephrosis,"[""hydronephrosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hypercalcemia,"[""hypercalcemia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hypercholesterolemia,"[""hypercholesterolemia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hyperemesisgravidarum,"[""Hyperemesis Gravidarum"", ""Hyperemesis gravidarum"", ""hyperemesis gravidarum""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+hypergammaglobulinemia,"[""hypergammaglobulinemia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hyperglycemia,"[""Hyperglycemia""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+hyperhidrosis,"[""hyperhidrosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hyperkalemia,"[""hyperkalemia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hyperlipidemia,"[""hyperlipidemia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hypernatremia,"[""hypernatremia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hyperopia,"[""hyperopia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hyperosmotichyperketoticstate,"[""hyperosmotic hyperketotic state""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hypertension,"[""Hypertension"", ""Hypertension ""]",A_disease_symptom_prediction|D_patient_profile,True,False,False,True,False,True,True,True,False,False,False,True
+hypertensionofpregnancy,"[""hypertension of pregnancy""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hypertensiveheartdisease,"[""Hypertensive Heart Disease"", ""Hypertensive heart disease"", ""hypertensive heart disease""]",B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,False,True,True,True,True,True,True,True,True,True,True,True
+hyperthyroidism,"[""Hyperthyroidism""]",A_disease_symptom_prediction|D_patient_profile,True,False,False,True,False,True,True,True,False,False,False,True
+hypertrophicobstructivecardiomyopathy(hocm),"[""hypertrophic obstructive cardiomyopathy (hocm)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hypocalcemia,"[""hypocalcemia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hypoglycemia,"[""Hypoglycemia"", ""hypoglycemia""]",A_disease_symptom_prediction|B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,True,True,True,True,True,True,True,True,True,True,True,True
+hypokalemia,"[""hypokalemia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hyponatremia,"[""hyponatremia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hypothermia,"[""hypothermia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+hypothyroidism,"[""Hypothyroidism"", ""hypothyroidism""]",A_disease_symptom_prediction|C_diseases_symptoms_augmented|D_patient_profile,True,False,True,True,False,True,True,True,False,False,False,True
+hypovolemia,"[""hypovolemia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+idiopathicabsenceofmenstruation,"[""idiopathic absence of menstruation""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+idiopathicexcessivemenstruation,"[""Idiopathic Excessive Menstruation"", ""Idiopathic excessive menstruation"", ""idiopathic excessive menstruation""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+idiopathicinfrequentmenstruation,"[""idiopathic infrequent menstruation""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+idiopathicirregularmenstrualcycle,"[""Idiopathic Irregular Menstrual Cycle"", ""Idiopathic irregular menstrual cycle"", ""idiopathic irregular menstrual cycle""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+idiopathicnonmenstrualbleeding,"[""idiopathic nonmenstrual bleeding""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+idiopathicpainfulmenstruation,"[""Idiopathic Painful Menstruation"", ""Idiopathic painful menstruation"", ""idiopathic painful menstruation""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+ileus,"[""ileus""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+impetigo,"[""Impetigo"", ""impetigo""]",A_disease_symptom_prediction|C_diseases_symptoms_augmented,True,False,True,False,False,True,True,True,False,False,False,False
+impulsecontroldisorder,"[""impulse control disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+indigestion,"[""indigestion""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+inducedabortion,"[""induced abortion""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+infectionofopenwound,"[""infection of open wound""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+infectiousgastroenteritis,"[""Infectious Gastroenteritis"", ""Infectious gastroenteritis"", ""infectious gastroenteritis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+influenza,"[""Influenza""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+ingrowntoenail,"[""ingrown toe nail""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+inguinalhernia,"[""inguinal hernia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+injuryoftheankle,"[""injury of the ankle""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+injurytointernalorgan,"[""injury to internal organ""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+injurytotheabdomen,"[""injury to the abdomen""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+injurytothearm,"[""Injury to the Arm"", ""Injury to the arm"", ""injury to the arm""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+injurytotheface,"[""injury to the face""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+injurytothefinger,"[""injury to the finger""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+injurytothehand,"[""injury to the hand""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+injurytothehip,"[""injury to the hip""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+injurytotheknee,"[""injury to the knee""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+injurytotheleg,"[""Injury to the Leg"", ""Injury to the leg"", ""injury to the leg""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+injurytotheshoulder,"[""injury to the shoulder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+injurytothespinalcord,"[""injury to the spinal cord""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+injurytothetrunk,"[""Injury to the Trunk"", ""Injury to the trunk"", ""injury to the trunk""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+insectbite,"[""insect bite""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+insulinoverdose,"[""insulin overdose""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+interstitiallungdisease,"[""interstitial lung disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+intertrigo(skincondition),"[""intertrigo (skin condition)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+intestinalcancer,"[""intestinal cancer""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+intestinaldisease,"[""intestinal disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+intestinalmalabsorption,"[""intestinal malabsorption""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+intestinalobstruction,"[""intestinal obstruction""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+intracerebralhemorrhage,"[""intracerebral hemorrhage""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+intracranialabscess,"[""intracranial abscess""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+intracranialhemorrhage,"[""intracranial hemorrhage""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+intussusception,"[""intussusception""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+iridocyclitis,"[""iridocyclitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+irondeficiencyanemia,"[""iron deficiency anemia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+irritablebowelsyndrome,"[""irritable bowel syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+ischemiaofthebowel,"[""ischemia of the bowel""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+ischemicheartdisease,"[""ischemic heart disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+itchingofunknowncause,"[""itching of unknown cause""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+jaundice,"[""Jaundice""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+jawdisorder,"[""jaw disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+jointeffusion,"[""joint effusion""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+juvenilerheumatoidarthritis,"[""juvenile rheumatoid arthritis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+kaposisarcoma,"[""kaposi sarcoma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+kidneycancer,"[""Kidney Cancer"", ""kidney cancer""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+kidneydisease,"[""Kidney Disease""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+kidneydiseaseduetolongstandinghypertension,"[""kidney disease due to longstanding hypertension""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+kidneyfailure,"[""kidney failure""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+kidneystone,"[""kidney stone""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+klinefeltersyndrome,"[""Klinefelter Syndrome""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+kneeligamentormeniscustear,"[""knee ligament or meniscus tear""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+labyrinthitis,"[""labyrinthitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+lactoseintolerance,"[""lactose intolerance""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+laryngitis,"[""laryngitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+lateralepicondylitis(tenniselbow),"[""lateral epicondylitis (tennis elbow)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+leukemia,"[""leukemia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+lewybodydementia,"[""lewy body dementia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+lice,"[""lice""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+lichenplanus,"[""lichen planus""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+lichensimplex,"[""lichen simplex""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+lipoma,"[""lipoma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+livercancer,"[""Liver Cancer"", ""liver cancer""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+liverdisease,"[""Liver Disease"", ""Liver disease"", ""liver disease""]",B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,False,True,True,True,True,True,True,True,True,True,True,True
+lumbago,"[""lumbago""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+lungcancer,"[""Lung Cancer"", ""lung cancer""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+lungcontusion,"[""lung contusion""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+lymedisease,"[""Lyme Disease"", ""lyme disease""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+lymphadenitis,"[""lymphadenitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+lymphangitis,"[""lymphangitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+lymphedema,"[""lymphedema""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+lymphogranulomavenereum,"[""lymphogranuloma venereum""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+lymphoma,"[""Lymphoma"", ""lymphoma""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+maculardegeneration,"[""Macular Degeneration"", ""Macular degeneration"", ""macular degeneration""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+magnesiumdeficiency,"[""magnesium deficiency""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+malaria,"[""Malaria"", ""malaria""]",A_disease_symptom_prediction|C_diseases_symptoms_augmented|D_patient_profile,True,False,True,True,False,True,True,True,False,False,False,True
+malegenitaliainfection,"[""male genitalia infection""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+malignanthypertension,"[""malignant hypertension""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+marfansyndrome,"[""Marfan Syndrome""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+marijuanaabuse,"[""Marijuana Abuse"", ""Marijuana abuse"", ""marijuana abuse""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+mastectomy,"[""mastectomy""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+mastoiditis,"[""mastoiditis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+measles,"[""Measles""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+meckeldiverticulum,"[""meckel diverticulum""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+melanoma,"[""Melanoma"", ""melanoma""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+menieredisease,"[""meniere disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+meningioma,"[""meningioma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+meningitis,"[""meningitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+menopause,"[""menopause""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+metabolicdisorder,"[""metabolic disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+metastaticcancer,"[""metastatic cancer""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+migraine,"[""Migraine"", ""migraine""]",A_disease_symptom_prediction|C_diseases_symptoms_augmented|D_patient_profile,True,False,True,True,False,True,True,True,False,False,False,True
+missedabortion,"[""missed abortion""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+mitralvalvedisease,"[""mitral valve disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+mittelschmerz,"[""mittelschmerz""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+molluscumcontagiosum,"[""molluscum contagiosum""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+mononeuritis,"[""mononeuritis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+mononucleosis,"[""mononucleosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+moyamoyadisease,"[""moyamoya disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+mucositis,"[""mucositis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+multiplemyeloma,"[""multiple myeloma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+multiplesclerosis,"[""Multiple Sclerosis"", ""Multiple sclerosis"", ""multiple sclerosis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,False,True,True,True,True,True,True,True,True,True,True,True
+mumps,"[""Mumps"", ""mumps""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+musclespasm,"[""muscle spasm""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+musculardystrophy,"[""Muscular Dystrophy"", ""muscular dystrophy""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+myastheniagravis,"[""myasthenia gravis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+myelodysplasticsyndrome,"[""myelodysplastic syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+myocardialinfarction(heart...,"[""Myocardial Infarction (Heart...""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+myocarditis,"[""myocarditis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+myoclonus,"[""myoclonus""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+myopia,"[""myopia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+myositis,"[""myositis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+narcolepsy,"[""narcolepsy""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+nasalpolyp,"[""nasal polyp""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+necrotizingfasciitis,"[""necrotizing fasciitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+neonataljaundice,"[""neonatal jaundice""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+nerveimpingementneartheshoulder,"[""nerve impingement near the shoulder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+neuralgia,"[""neuralgia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+neurofibromatosis,"[""neurofibromatosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+neuropathyduetodrugs,"[""neuropathy due to drugs""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+neurosis,"[""neurosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+nonalcoholicliverdisease(nash),"[""nonalcoholic liver disease (nash)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+noninfectiousgastroenteritis,"[""Noninfectious Gastroenteritis"", ""Noninfectious gastroenteritis"", ""noninfectious gastroenteritis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+normalpressurehydrocephalus,"[""normal pressure hydrocephalus""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+nosedisorder,"[""Nose Disorder"", ""Nose disorder"", ""nose disorder""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+obesity,"[""obesity""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+obsessive-compulsivedisorde...,"[""Obsessive-Compulsive Disorde...""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+obsessivecompulsivedisorder(ocd),"[""obsessive compulsive disorder (ocd)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+obstructivesleepapnea(osa),"[""Obstructive Sleep Apnea (OSA)"", ""Obstructive sleep apnea (OSA)"", ""obstructive sleep apnea (osa)""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+omphalitis,"[""omphalitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+onychomycosis,"[""onychomycosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundduetotrauma,"[""open wound due to trauma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundfromsurgicalincision,"[""open wound from surgical incision""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundoftheabdomen,"[""open wound of the abdomen""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundofthearm,"[""open wound of the arm""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundoftheback,"[""open wound of the back""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundofthecheek,"[""open wound of the cheek""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundofthechest,"[""open wound of the chest""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundoftheear,"[""open wound of the ear""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundoftheeye,"[""open wound of the eye""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundoftheface,"[""open wound of the face""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundofthefinger,"[""open wound of the finger""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundofthefoot,"[""open wound of the foot""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundofthehand,"[""open wound of the hand""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundofthehead,"[""open wound of the head""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundofthejaw,"[""open wound of the jaw""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundoftheknee,"[""open wound of the knee""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundofthelip,"[""open wound of the lip""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundofthemouth,"[""open wound of the mouth""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundoftheneck,"[""open wound of the neck""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundofthenose,"[""open wound of the nose""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+openwoundoftheshoulder,"[""open wound of the shoulder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+oppositionaldisorder,"[""oppositional disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+opticneuritis,"[""optic neuritis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+oralleukoplakia,"[""oral leukoplakia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+oralmucosallesion,"[""oral mucosal lesion""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+oralthrush(yeastinfection),"[""oral thrush (yeast infection)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+orbitalcellulitis,"[""orbital cellulitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+orthostatichypotension,"[""orthostatic hypotension""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+osteoarthristis,"[""Osteoarthristis""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+osteoarthritis,"[""Osteoarthritis"", ""osteoarthritis""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+osteochondroma,"[""osteochondroma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+osteochondrosis,"[""osteochondrosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+osteomyelitis,"[""Osteomyelitis"", ""osteomyelitis""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+osteoporosis,"[""Osteoporosis"", ""osteoporosis""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+otitisexterna(swimmer'sear),"[""Otitis Externa (Swimmer's Ear)"", ""Otitis externa (swimmer's ear)"", ""otitis externa (swimmer's ear)""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+otitismedia,"[""Otitis Media"", ""Otitis media"", ""otitis media""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+otitismedia(earinfection),"[""Otitis Media (Ear Infection)""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+otosclerosis,"[""otosclerosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+ovariancancer,"[""Ovarian Cancer"", ""ovarian cancer""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+ovariancyst,"[""ovarian cyst""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+ovariantorsion,"[""ovarian torsion""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+overflowincontinence,"[""overflow incontinence""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+painafteranoperation,"[""Pain After an Operation"", ""Pain after an operation"", ""pain after an operation""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+paindisorderaffectingtheneck,"[""pain disorder affecting the neck""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pancreaticcancer,"[""Pancreatic Cancer"", ""pancreatic cancer""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+pancreatitis,"[""Pancreatitis""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+panicattack,"[""panic attack""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+panicdisorder,"[""Panic Disorder"", ""Panic disorder"", ""panic disorder""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+paralysis(brainhemorrhage),"[""Paralysis (brain hemorrhage)""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+parasiticdisease,"[""parasitic disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+parathyroidadenoma,"[""parathyroid adenoma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+parkinson'sdisease,"[""Parkinson's Disease""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+parkinsondisease,"[""parkinson disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+paronychia,"[""paronychia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+paroxysmalsupraventriculartachycardia,"[""paroxysmal supraventricular tachycardia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+paroxysmalventriculartachycardia,"[""paroxysmal ventricular tachycardia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pelvicfistula,"[""pelvic fistula""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pelvicinflammatorydisease,"[""Pelvic Inflammatory Disease"", ""Pelvic inflammatory disease"", ""pelvic inflammatory disease""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+pelvicorganprolapse,"[""pelvic organ prolapse""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pemphigus,"[""pemphigus""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pepticulcerdiseae,"[""Peptic ulcer diseae""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+pericarditis,"[""pericarditis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+peripheralarterialdisease,"[""peripheral arterial disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+peripheralarterialembolism,"[""peripheral arterial embolism""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+peripheralnervedisorder,"[""Peripheral Nerve Disorder"", ""Peripheral nerve disorder"", ""peripheral nerve disorder""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+perirectalinfection,"[""perirectal infection""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+peritonitis,"[""peritonitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+peritonsillarabscess,"[""peritonsillar abscess""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+persistentvomitingofunknowncause,"[""persistent vomiting of unknown cause""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+personalitydisorder,"[""Personality Disorder"", ""Personality disorder"", ""personality disorder""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+peyroniedisease,"[""peyronie disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pharyngitis,"[""pharyngitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+phimosis,"[""phimosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pilonidalcyst,"[""pilonidal cyst""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pinguecula,"[""pinguecula""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pinworminfection,"[""pinworm infection""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pituitaryadenoma,"[""pituitary adenoma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pituitarydisorder,"[""pituitary disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pityriasisrosea,"[""pityriasis rosea""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+placentalabruption,"[""placental abruption""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+placentaprevia,"[""placenta previa""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+plantarfasciitis,"[""plantar fasciitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pleuraleffusion,"[""pleural effusion""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pneumoconiosis,"[""pneumoconiosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pneumocystispneumonia(pcp),"[""Pneumocystis Pneumonia (PCP)""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+pneumonia,"[""Pneumonia"", ""pneumonia""]",A_disease_symptom_prediction|B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,True,True,True,True,True,True,True,True,True,True,True,True
+pneumothorax,"[""Pneumothorax"", ""pneumothorax""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+poisoningduetoanalgesics,"[""poisoning due to analgesics""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+poisoningduetoanticonvulsants,"[""poisoning due to anticonvulsants""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+poisoningduetoantidepressants,"[""poisoning due to antidepressants""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+poisoningduetoantihypertensives,"[""poisoning due to antihypertensives""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+poisoningduetoantimicrobialdrugs,"[""poisoning due to antimicrobial drugs""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+poisoningduetoantipsychotics,"[""poisoning due to antipsychotics""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+poisoningduetoethyleneglycol,"[""poisoning due to ethylene glycol""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+poisoningduetogas,"[""poisoning due to gas""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+poisoningduetoopioids,"[""poisoning due to opioids""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+poisoningduetosedatives,"[""poisoning due to sedatives""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+polio,"[""Polio""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+polycystickidneydisease,"[""polycystic kidney disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+polycysticovariansyndrome(pcos),"[""polycystic ovarian syndrome (pcos)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+polycysticovarysyndrome(pcos),"[""Polycystic Ovary Syndrome (PCOS)""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+polycythemiavera,"[""polycythemia vera""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+polymyalgiarheumatica,"[""polymyalgia rheumatica""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+post-traumaticstressdisorder(ptsd),"[""post-traumatic stress disorder (ptsd)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+postoperativeinfection,"[""postoperative infection""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+postpartumdepression,"[""postpartum depression""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+prader-willisyndrome,"[""Prader-Willi Syndrome""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+preeclampsia,"[""preeclampsia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pregnancy,"[""pregnancy""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+prematureatrialcontractions(pacs),"[""premature atrial contractions (pacs)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+prematureovarianfailure,"[""premature ovarian failure""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+prematureruptureofamnioticmembrane,"[""premature rupture of amniotic membrane""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+prematureventricularcontractions(pvcs),"[""premature ventricular contractions (pvcs)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+premenstrualtensionsyndrome,"[""premenstrual tension syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+presbyacusis,"[""presbyacusis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+presbyopia,"[""presbyopia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+priapism,"[""priapism""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+primaryimmunodeficiency,"[""primary immunodeficiency""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+primaryinsomnia,"[""primary insomnia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+primarykidneydisease,"[""primary kidney disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+primarythrombocythemia,"[""primary thrombocythemia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+problemduringpregnancy,"[""Problem During Pregnancy"", ""Problem during pregnancy"", ""problem during pregnancy""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+prostatecancer,"[""Prostate Cancer"", ""prostate cancer""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+prostatitis,"[""prostatitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+proteindeficiency,"[""protein deficiency""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pseudohypoparathyroidism,"[""pseudohypoparathyroidism""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pseudotumorcerebri,"[""pseudotumor cerebri""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+psoriasis,"[""Psoriasis"", ""psoriasis""]",A_disease_symptom_prediction|B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,True,True,True,True,True,True,True,True,True,True,True,True
+psychosexualdisorder,"[""psychosexual disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+psychoticdisorder,"[""psychotic disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pterygium,"[""pterygium""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pulmonarycongestion,"[""pulmonary congestion""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pulmonaryembolism,"[""pulmonary embolism""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pulmonaryeosinophilia,"[""pulmonary eosinophilia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pulmonaryfibrosis,"[""pulmonary fibrosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pulmonaryhypertension,"[""pulmonary hypertension""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pulmonicvalvedisease,"[""pulmonic valve disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pyelonephritis,"[""pyelonephritis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pyloricstenosis,"[""pyloric stenosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+pyogenicskininfection,"[""Pyogenic Skin Infection"", ""Pyogenic skin infection"", ""pyogenic skin infection""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+rabies,"[""Rabies""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+raynauddisease,"[""raynaud disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+reactivearthritis,"[""reactive arthritis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+rectaldisorder,"[""Rectal Disorder"", ""Rectal disorder"", ""rectal disorder""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+restlesslegsyndrome,"[""restless leg syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+retinaldetachment,"[""retinal detachment""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+retinopathyduetohighbloodpressure,"[""retinopathy due to high blood pressure""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+rhabdomyolysis,"[""rhabdomyolysis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+rheumaticfever,"[""rheumatic fever""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+rheumatoidarthritis,"[""Rheumatoid Arthritis"", ""rheumatoid arthritis""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+rockymountainspottedfever,"[""rocky mountain spotted fever""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+rosacea,"[""rosacea""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+rotatorcuffinjury,"[""rotator cuff injury""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+rubella,"[""Rubella""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+salivaryglanddisorder,"[""salivary gland disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+sarcoidosis,"[""sarcoidosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+scabies,"[""scabies""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+scar,"[""scar""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+scarletfever,"[""scarlet fever""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+schizophrenia,"[""Schizophrenia"", ""schizophrenia""]",B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,False,True,True,True,True,True,True,True,True,True,True,True
+sciatica,"[""sciatica""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+scleritis,"[""scleritis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+scleroderma,"[""scleroderma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+scoliosis,"[""Scoliosis"", ""scoliosis""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+scurvy,"[""scurvy""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+seasonalallergies(hayfever),"[""Seasonal Allergies (Hay Fever)"", ""Seasonal allergies (hay fever)"", ""seasonal allergies (hay fever)""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+sebaceouscyst,"[""Sebaceous Cyst"", ""Sebaceous cyst"", ""sebaceous cyst""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+seborrheicdermatitis,"[""seborrheic dermatitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+seborrheickeratosis,"[""seborrheic keratosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+sensorineuralhearingloss,"[""sensorineural hearing loss""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+sepsis,"[""Sepsis"", ""sepsis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,False,True,True,True,True,True,True,True,True,True,True,True
+septicarthritis,"[""septic arthritis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+shingles(herpeszoster),"[""shingles (herpes zoster)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+sialoadenitis,"[""sialoadenitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+sicklecellanemia,"[""Sickle Cell Anemia"", ""sickle cell anemia""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+sicklecellcrisis,"[""Sickle Cell Crisis"", ""Sickle cell crisis"", ""sickle cell crisis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+sicksinussyndrome,"[""sick sinus syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+sinusbradycardia,"[""Sinus Bradycardia"", ""Sinus bradycardia"", ""sinus bradycardia""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+sinusitis,"[""Sinusitis""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+sjogrensyndrome,"[""sjogren syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+skincancer,"[""skin cancer""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+skindisorder,"[""skin disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+skinpigmentationdisorder,"[""Skin Pigmentation Disorder"", ""Skin pigmentation disorder"", ""skin pigmentation disorder""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+skinpolyp,"[""Skin Polyp"", ""Skin polyp"", ""skin polyp""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+sleepapnea,"[""Sleep Apnea""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+smokingortobaccoaddiction,"[""smoking or tobacco addiction""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+socialphobia,"[""social phobia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+softtissuesarcoma,"[""soft tissue sarcoma""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+somatizationdisorder,"[""somatization disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+spermatocele,"[""spermatocele""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+spherocytosis,"[""spherocytosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+spinabifida,"[""Spina Bifida"", ""spina bifida""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+spinalstenosis,"[""Spinal Stenosis"", ""Spinal stenosis"", ""spinal stenosis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+spinocerebellarataxia,"[""spinocerebellar ataxia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+spondylitis,"[""spondylitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+spondylolisthesis,"[""spondylolisthesis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+spondylosis,"[""Spondylosis"", ""spondylosis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+spontaneousabortion,"[""Spontaneous Abortion"", ""Spontaneous abortion"", ""spontaneous abortion""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+sporotrichosis,"[""sporotrichosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+sprainorstrain,"[""Sprain or Strain"", ""Sprain or strain"", ""sprain or strain""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+stenosisofthetearduct,"[""stenosis of the tear duct""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+stomachcancer,"[""stomach cancer""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+strepthroat,"[""Strep Throat"", ""Strep throat"", ""strep throat""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+stressincontinence,"[""stress incontinence""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+strictureoftheesophagus,"[""stricture of the esophagus""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+stroke,"[""Stroke"", ""stroke""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+stye,"[""Stye"", ""stye""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+subacutethyroiditis,"[""subacute thyroiditis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+subarachnoidhemorrhage,"[""subarachnoid hemorrhage""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+subconjunctivalhemorrhage,"[""subconjunctival hemorrhage""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+subduralhemorrhage,"[""subdural hemorrhage""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+substance-relatedmentaldisorder,"[""substance-related mental disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+syndromeofinappropriatesecretionofadh(siadh),"[""syndrome of inappropriate secretion of adh (siadh)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+syphilis,"[""syphilis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+syringomyelia,"[""syringomyelia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+systemiclupuserythematosis(sle),"[""systemic lupus erythematosis (sle)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+systemiclupuserythematosus...,"[""Systemic Lupus Erythematosus...""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+teethingsyndrome,"[""teething syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+temporaryorbenignbloodinurine,"[""Temporary or Benign Blood in Urine"", ""Temporary or benign blood in urine"", ""temporary or benign blood in urine""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+temporomandibularjointdisorder,"[""temporomandibular joint disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+tendinitis,"[""tendinitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+tensionheadache,"[""tension headache""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+testicularcancer,"[""Testicular Cancer"", ""testicular cancer""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+testiculardisorder,"[""testicular disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+testiculartorsion,"[""testicular torsion""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+tetanus,"[""Tetanus""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+thalassemia,"[""thalassemia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+thoracicaorticaneurysm,"[""thoracic aortic aneurysm""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+thoracicoutletsyndrome,"[""thoracic outlet syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+threatenedpregnancy,"[""Threatened Pregnancy"", ""Threatened pregnancy"", ""threatened pregnancy""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+thrombocytopenia,"[""thrombocytopenia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+thrombophlebitis,"[""thrombophlebitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+thyroidcancer,"[""Thyroid Cancer"", ""thyroid cancer""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+thyroiddisease,"[""thyroid disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+thyroidnodule,"[""thyroid nodule""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+tic(movement)disorder,"[""tic (movement) disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+tietzesyndrome,"[""tietze syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+tinnitusofunknowncause,"[""tinnitus of unknown cause""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+tonsillarhypertrophy,"[""tonsillar hypertrophy""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+tonsillitis,"[""Tonsillitis"", ""tonsillitis""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+toothabscess,"[""tooth abscess""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+toothdisorder,"[""tooth disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+torticollis,"[""torticollis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+tourettesyndrome,"[""Tourette Syndrome"", ""tourette syndrome""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+toxicmultinodulargoiter,"[""toxic multinodular goiter""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+toxoplasmosis,"[""toxoplasmosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+tracheitis,"[""tracheitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+transientischemicattack,"[""transient ischemic attack""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+trichiasis,"[""trichiasis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+trichinosis,"[""trichinosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+trichomonasinfection,"[""trichomonas infection""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+tricuspidvalvedisease,"[""tricuspid valve disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+trigeminalneuralgia,"[""trigeminal neuralgia""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+triggerfinger(fingerdisorder),"[""trigger finger (finger disorder)""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+tuberculosis,"[""Tuberculosis"", ""tuberculosis""]",A_disease_symptom_prediction|C_diseases_symptoms_augmented|D_patient_profile,True,False,True,True,False,True,True,True,False,False,False,True
+tuberoussclerosis,"[""tuberous sclerosis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+turnersyndrome,"[""Turner Syndrome"", ""turner syndrome""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+typhoid,"[""Typhoid""]",A_disease_symptom_prediction,True,False,False,False,False,True,True,True,False,False,False,False
+typhoidfever,"[""Typhoid Fever"", ""typhoid fever""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+ulcerativecolitis,"[""Ulcerative Colitis"", ""ulcerative colitis""]",C_diseases_symptoms_augmented|D_patient_profile,False,False,True,True,False,True,False,False,False,False,False,True
+urethraldisorder,"[""urethral disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+urethralstricture,"[""urethral stricture""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+urethralvalves,"[""urethral valves""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+urethritis,"[""urethritis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+urgeincontinence,"[""urge incontinence""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+urinarytractinfection,"[""Urinary Tract Infection"", ""Urinary tract infection"", ""urinary tract infection""]",A_disease_symptom_prediction|B_diseases_symptoms|C_diseases_symptoms_augmented|D_patient_profile|E_info_complementaria,True,True,True,True,True,True,True,True,True,True,True,True
+urinarytractinfection(uti),"[""Urinary Tract Infection (UTI)""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+urinarytractobstruction,"[""urinary tract obstruction""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+uterineatony,"[""uterine atony""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+uterinecancer,"[""uterine cancer""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+uterinefibroids,"[""uterine fibroids""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+uveitis,"[""uveitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+vacterlsyndrome,"[""vacterl syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+vaginalcyst,"[""Vaginal Cyst"", ""Vaginal cyst"", ""vaginal cyst""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+vaginalyeastinfection,"[""vaginal yeast infection""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+vaginismus,"[""vaginismus""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+vaginitis,"[""Vaginitis"", ""vaginitis""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+valleyfever,"[""valley fever""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+varicoceleofthetesticles,"[""varicocele of the testicles""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+varicoseveins,"[""Varicose veins"", ""varicose veins""]",A_disease_symptom_prediction|C_diseases_symptoms_augmented,True,False,True,False,False,True,True,True,False,False,False,False
+vasculitis,"[""vasculitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+venousinsufficiency,"[""venous insufficiency""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+vertebrobasilarinsufficiency,"[""vertebrobasilar insufficiency""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+vesicoureteralreflux,"[""vesicoureteral reflux""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+viralexanthem,"[""viral exanthem""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+viralhepatitis,"[""viral hepatitis""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+viralwarts,"[""viral warts""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+vitaminadeficiency,"[""vitamin a deficiency""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+vitaminb12deficiency,"[""vitamin b12 deficiency""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+vitaminddeficiency,"[""vitamin d deficiency""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+vitreousdegeneration,"[""vitreous degeneration""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+vitreoushemorrhage,"[""vitreous hemorrhage""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+vocalcordpolyp,"[""vocal cord polyp""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+volvulus,"[""volvulus""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+vonwillebranddisease,"[""von willebrand disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+vulvarcancer,"[""vulvar cancer""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+vulvardisorder,"[""vulvar disorder""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+vulvodynia,"[""Vulvodynia"", ""vulvodynia""]",B_diseases_symptoms|C_diseases_symptoms_augmented|E_info_complementaria,False,True,True,False,True,True,True,True,True,True,True,False
+wernickekorsakoffsyndrome,"[""wernicke korsakoff syndrome""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+whitebloodcelldisease,"[""white blood cell disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+whoopingcough,"[""whooping cough""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+williamssyndrome,"[""Williams Syndrome""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
+wilsondisease,"[""wilson disease""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+yeastinfection,"[""yeast infection""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+zenkerdiverticulum,"[""zenker diverticulum""]",C_diseases_symptoms_augmented,False,False,True,False,False,True,False,False,False,False,False,False
+zikavirus,"[""Zika Virus""]",D_patient_profile,False,False,False,True,False,True,False,False,False,False,False,True
