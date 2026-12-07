@@ -87,7 +87,7 @@
             },
             {
               "id": "4a96fe71-2d12-4810-ac05-3f09fe49d553",
-              "name": "recomendaciones",
+              "name": "recommendations",
               "value": "[   \"Mantener hidratación constante y reposo.\",   \"Consultar a un médico si los síntomas empeoran o superan las 48 horas.\" ]",
               "type": "array"
             },
@@ -116,7 +116,7 @@
           "options": {
             "caseSensitive": true,
             "leftValue": "",
-            "typeValidation": "strict",
+            "typeValidation": "loose",
             "version": 4
           },
           "conditions": [
@@ -149,8 +149,9 @@
               }
             }
           ],
-          "combinator": "and"
+          "combinator": "or"
         },
+        "looseTypeValidation": true,
         "options": {}
       },
       "type": "n8n-nodes-base.if",
@@ -165,7 +166,7 @@
     {
       "parameters": {
         "mode": "raw",
-        "jsonOutput": "=const pre = $('Validar información').first().json;\nconst ai = $input.first().json;\nconst conditions = Array.isArray(ai.conditions) ? ai.conditions : [];\n\nreturn [{\n  json: {\n    ok: true,\n    language: pre.language,\n    emergency: false,\n    urgency: {\n      code: conditions.length === 0 ? \"unknown\" : \"yellow\",\n      validated: conditions.length > 0,\n      justification: pre.language === \"en\"\n        ? \"High symptom intensity, worsening progression, or risk factors requiring prompt medical evaluation.\"\n        : \"Intensidad alta de síntomas, evolución desfavorable o factores de riesgo que ameritan valoración médica pronta.\",\n      risk_factors: ai.risk_factors || []\n    },\n    conditions: conditions,\n    recommendations: ai.recommendations || [],\n    sources: ai.sources || []\n  }\n}];\n\n",
+        "jsonOutput": "={{\n  {\n    ok: true,\n    language: $('Validar información').first().json.language || 'es',\n    emergency: false,\n    urgency: {\n      code: ($json.conditions || []).length === 0 ? 'unknown' : 'yellow',\n      validated: ($json.conditions || []).length > 0,\n      justification: ($('Validar información').first().json.language === 'en')\n        ? 'High symptom intensity, worsening progression, or risk factors requiring prompt medical evaluation.'\n        : 'Intensidad alta de síntomas, evolución desfavorable o factores de riesgo que ameritan valoración médica pronta.',\n      risk_factors: $json.risk_factors || []\n    },\n    conditions: $json.conditions || [],\n    recommendations: $json.recommendations || [],\n    sources: $json.sources || []\n  }\n}}\n",
         "options": {}
       },
       "type": "n8n-nodes-base.set",
@@ -525,7 +526,7 @@
     "executionOrder": "v1",
     "binaryMode": "separate"
   },
-  "versionId": "c991aa9e-eb1b-4e01-91ce-341947cacf94",
+  "versionId": "a0abfb0c-7a20-44cf-9300-5634c04b7a5e",
   "meta": {
     "instanceId": "4f6289fceafcdfdb33b39bd54b2f3927d82af5785bbf75a3bae5e0bef9bea41a"
   },
