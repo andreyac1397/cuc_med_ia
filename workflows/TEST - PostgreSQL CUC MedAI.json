@@ -1,0 +1,107 @@
+{
+  "name": "TEST - PostgreSQL CUC MedAI",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -80,
+        48
+      ],
+      "id": "c899a85c-9c8b-4420-aa64-ade2aee0ff2b",
+      "name": "TEST - PostgreSQL CUC MedAI"
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "WITH sintomas_usuario AS (\n\n    SELECT sintoma_id\n    FROM medai.sintoma\n\n    WHERE symptom_key = ANY(\n        string_to_array($1::text, '|')\n    )\n),\n\nranking AS (\n\n    SELECT\n        e.enfermedad_id,\n        e.disease_key,\n\n        COUNT(DISTINCT es.sintoma_id)\n            AS sintomas_coincidentes,\n\n        SUM(es.apariciones)\n            AS evidencia_total,\n\n        ROUND(\n            AVG(es.peso_severidad)\n            FILTER (\n                WHERE es.peso_severidad IS NOT NULL\n            ),\n            2\n        ) AS severidad_promedio\n\n    FROM sintomas_usuario su\n\n    JOIN medai.enfermedad_sintoma es\n        ON es.sintoma_id = su.sintoma_id\n\n    JOIN medai.enfermedad e\n        ON e.enfermedad_id = es.enfermedad_id\n\n    GROUP BY\n        e.enfermedad_id,\n        e.disease_key\n\n    ORDER BY\n        sintomas_coincidentes DESC,\n        evidencia_total DESC\n\n    LIMIT 5\n)\n\nSELECT\n    r.disease_key,\n    et.nombre AS enfermedad,\n    et.idioma,\n\n    r.sintomas_coincidentes,\n    r.evidencia_total,\n    r.severidad_promedio,\n\n    COALESCE(\n        jsonb_agg(im.contenido ORDER BY im.orden)\n        FILTER (WHERE im.tipo = 'DESCRIPCION'),\n        '[]'::jsonb\n    ) AS descripcion,\n\n    COALESCE(\n        jsonb_agg(im.contenido ORDER BY im.orden)\n        FILTER (WHERE im.tipo = 'PRECAUCION'),\n        '[]'::jsonb\n    ) AS precauciones,\n\n    COALESCE(\n        jsonb_agg(im.contenido ORDER BY im.orden)\n        FILTER (WHERE im.tipo = 'DIETA'),\n        '[]'::jsonb\n    ) AS dieta,\n\n    COALESCE(\n        jsonb_agg(im.contenido ORDER BY im.orden)\n        FILTER (WHERE im.tipo = 'EJERCICIO'),\n        '[]'::jsonb\n    ) AS ejercicio,\n\n    COALESCE(\n        jsonb_agg(im.contenido ORDER BY im.orden)\n        FILTER (WHERE im.tipo = 'MEDICACION'),\n        '[]'::jsonb\n    ) AS medicacion\n\nFROM ranking r\n\nJOIN medai.enfermedad_texto et\n    ON et.enfermedad_id = r.enfermedad_id\n   AND et.idioma = $2\n\nLEFT JOIN medai.informacion_medica im\n    ON im.enfermedad_id = r.enfermedad_id\n   AND im.idioma = $2\n\nGROUP BY\n    r.enfermedad_id,\n    r.disease_key,\n    et.nombre,\n    et.idioma,\n    r.sintomas_coincidentes,\n    r.evidencia_total,\n    r.severidad_promedio\n\nORDER BY\n    r.sintomas_coincidentes DESC,\n    r.evidencia_total DESC;",
+        "options": {
+          "queryReplacement": "={{ $json.symptoms }},{{ $json.language }}"
+        }
+      },
+      "id": "076707e4-4b6d-4779-b3b7-5d93507b1f7d",
+      "name": "Postgres - Test Azure",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.8,
+      "position": [
+        304,
+        48
+      ],
+      "credentials": {
+        "postgres": {
+          "id": "3z6Xcfnb9EsxEGbX",
+          "name": "Postgres account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "d8cec17a-da09-49b7-b15d-b8ccb8a44eb7",
+              "name": "symptoms",
+              "value": "headache|nausea",
+              "type": "string"
+            },
+            {
+              "id": "cf9a7294-570f-4dfa-bb84-4bba019ded7e",
+              "name": "language",
+              "value": "en",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        112,
+        48
+      ],
+      "id": "521f3c2c-1b67-4aeb-bb31-fb9e911d755c",
+      "name": "Edit Fields"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "TEST - PostgreSQL CUC MedAI": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields": {
+      "main": [
+        [
+          {
+            "node": "Postgres - Test Azure",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "7a292908-9764-43a1-8b7e-326ae977a92a",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "17ffc8c4d069bf34561686d9c3791948c3efcdc98bc9b5750739ee674d073aaf"
+  },
+  "nodeGroups": [],
+  "id": "c2gKLgD5f5NjKRT8",
+  "tags": []
+}
