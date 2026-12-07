@@ -1,0 +1,506 @@
+/* ======================================================
+   CUC MedAI - Diseño adaptable y exportación de informes
+   ====================================================== */
+
+
+/* ======================================================
+   PANTALLAS DE ESCRITORIO
+   ====================================================== */
+
+@media (min-width: 1000px) {
+    .shell {
+        padding: 20px;
+        margin: 32px auto;
+    }
+
+    .main {
+        padding: 24px 5px;
+    }
+
+    .site-header {
+        padding: 18px;
+    }
+
+    .hero {
+        padding: 34px 30px;
+    }
+
+    .hero img {
+        width: 150px;
+    }
+}
+
+
+/* ======================================================
+   DISPOSITIVOS MÓVILES
+   ====================================================== */
+
+@media (max-width: 600px) {
+    .shell {
+        width: calc(100% - 16px);
+        margin: 8px auto;
+        padding: 10px;
+        border-radius: 13px;
+    }
+
+    .site-header {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .brand {
+        width: 145px;
+        height: auto;
+    }
+
+    .brand-name {
+        font-size: 1.02rem;
+    }
+
+    .brand-caption {
+        font-size: .65rem;
+    }
+
+    .language button {
+        padding: 5px 8px;
+    }
+
+    .nav button {
+        font-size: .78rem;
+        padding: 8px 3px;
+    }
+
+    .main {
+        padding: 18px 1px;
+    }
+
+    .hero {
+        padding: 20px 15px;
+    }
+
+    .hero h1 {
+        font-size: 1.65rem;
+    }
+
+    .hero img {
+        width: 75px;
+    }
+
+    .hero .eyebrow {
+        font-size: .65rem;
+    }
+
+    .grid-3 {
+        gap: 6px;
+    }
+
+    .feature {
+        padding: 9px 5px;
+        font-size: .75rem;
+        min-height: 100px;
+    }
+
+    .progress {
+        gap: 4px;
+    }
+
+    .progress button {
+        font-size: .65rem;
+    }
+
+    .panel {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 1.45rem;
+    }
+
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .choices.inline {
+        gap: 7px 12px;
+    }
+
+    .footer-actions .btn {
+        padding: 9px 12px;
+    }
+
+    .grid-2 {
+        gap: 8px;
+    }
+}
+
+
+/* ======================================================
+   PANTALLAS MUY ESTRECHAS
+   ====================================================== */
+
+@media (max-width: 355px) {
+    .hero img {
+        width: 53px;
+    }
+
+    .brand-caption {
+        display: none;
+    }
+
+    .progress button {
+        font-size: .58rem;
+    }
+
+    .nav button {
+        font-size: .72rem;
+    }
+
+    .language button {
+        padding: 4px 7px;
+    }
+}
+
+
+/* ======================================================
+   ACCESIBILIDAD Y REDUCCIÓN DE ANIMACIONES
+   ====================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+
+/* ======================================================
+   PROGRESO Y RESUMEN DEL FORMULARIO
+   ====================================================== */
+
+@media (max-width: 480px) {
+    .progress {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px 7px;
+    }
+
+    .progress button {
+        font-size: .72rem;
+        overflow-wrap: normal;
+    }
+
+    .summary-item .btn {
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
+    .summary-item dt {
+        min-width: 0;
+    }
+
+    .nav button {
+        line-height: 1.3;
+    }
+}
+
+
+/* ======================================================
+   INFORMACIÓN DEL PACIENTE Y DETALLES DE SÍNTOMAS
+   ====================================================== */
+
+@media (max-width: 520px) {
+    .patient-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .accordion-body {
+        padding: 12px;
+    }
+
+    .accordion-toggle {
+        padding: 12px;
+        gap: 7px;
+    }
+
+    .range-value {
+        font-size: 1rem;
+    }
+
+    .detail-controls {
+        justify-content: stretch;
+    }
+
+    .detail-controls .btn {
+        flex: 1;
+    }
+
+    .footer-actions > .row {
+        width: 100%;
+    }
+
+    .footer-actions > .row .btn {
+        flex: 1;
+    }
+
+    .footer-actions > [data-action=next] {
+        width: 100%;
+    }
+
+    .dialog-content {
+        padding: 17px;
+    }
+}
+
+
+/* ======================================================
+   ANTECEDENTES MÉDICOS
+   ====================================================== */
+
+@media (max-width: 420px) {
+    .history-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .history-filters .btn {
+        font-size: .76rem;
+    }
+
+    .history-panel {
+        padding: 11px;
+    }
+}
+
+
+/* ======================================================
+   REPOSITORIO E INTEGRANTES DEL PROYECTO
+   ====================================================== */
+
+@media (max-width: 600px) {
+    .github-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .github-card.panel {
+        padding: 14px 9px;
+    }
+}
+
+@media (max-width: 355px) {
+    .github-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ======================================================
+   EXPORTACIÓN DEL INFORME EN PDF
+   ====================================================== */
+
+@page {
+    size: A4;
+    margin: 15mm;
+}
+
+@media print {
+
+    /* Configuración general del documento */
+
+    html,
+    body {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 0;
+        background: #FFFFFF !important;
+        color: #24364B;
+
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+
+    /* Contenedor principal */
+
+    .shell {
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: none !important;
+        border-radius: 0;
+        box-shadow: none !important;
+        overflow: visible !important;
+        background: #FFFFFF;
+    }
+
+    .main {
+        width: 100%;
+        padding: 16px 0;
+        overflow: visible !important;
+    }
+
+    .main > .stack {
+        display: block;
+    }
+
+    .main > .stack > * {
+        margin-bottom: 12px;
+    }
+
+
+    /* Elementos excluidos del informe */
+
+    .nav,
+    .language,
+    .btn,
+    .no-print,
+    .skip-link,
+    #skip,
+    .footer-actions,
+    dialog {
+        display: none !important;
+    }
+
+
+    /* Encabezado e identidad visual */
+
+    .site-header {
+        background: #102B46 !important;
+        color: #FFFFFF !important;
+        padding: 18px !important;
+        border-radius: 10px;
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .brand {
+        width: 180px;
+        height: auto;
+    }
+
+    .brand-caption {
+        display: block !important;
+        color: #CBD5E1 !important;
+        font-size: 10pt;
+    }
+
+
+    /* Títulos y contenido */
+
+    h1 {
+        font-size: 21pt;
+    }
+
+    h2 {
+        font-size: 15pt;
+    }
+
+    h3 {
+        font-size: 12pt;
+    }
+
+    h1,
+    h2,
+    h3 {
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+
+    p,
+    li {
+        font-size: 10pt;
+        line-height: 1.5;
+        orphans: 3;
+        widows: 3;
+    }
+
+    .caption {
+        font-size: 9pt;
+    }
+
+    .text-block {
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+
+    /* Tarjetas de resultados */
+
+    .panel {
+        background: #FFFFFF !important;
+        border: 1px solid #000000 !important;
+        border-radius: 8px;
+        padding: 14px !important;
+        margin-bottom: 12px;
+        box-shadow: none !important;
+        overflow: visible !important;
+    }
+
+    .panel .row,
+    .notice,
+    .chip-list {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+
+    /* Nivel de urgencia y colores */
+
+    .urgency-mark,
+    .status-color,
+    .notice,
+    .chip {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .urgency-mark {
+        flex-shrink: 0;
+    }
+
+
+    /* Síntomas coincidentes */
+
+    .chip-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .chip {
+        font-size: 9pt;
+        border: 1px solid #CBD5E1;
+    }
+
+
+    /* Recomendaciones y fuentes */
+
+    .results-list {
+        padding-left: 20px;
+    }
+
+    .results-list li {
+        margin-bottom: 5px;
+    }
+
+
+    /* Pie de página y aviso médico */
+
+    .site-footer {
+        margin-top: 18px;
+        padding-top: 12px;
+        border-top: 1px solid #CBD5E1;
+        background: #FFFFFF !important;
+        color: #475569 !important;
+        text-align: center;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .site-footer p {
+        font-size: 8pt;
+        line-height: 1.5;
+    }
+}
