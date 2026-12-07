@@ -1,9 +1,536 @@
 {
-  "name": "CUC MedAI",
-  "nodes": [],
-  "connections": {},
-  "settings": {
-    "executionOrder": "v1"
+  "name": "med_AI",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "4049df5f-7463-49d7-bdb8-3e875472154b",
+        "responseMode": "responseNode",
+        "options": {
+          "allowedOrigins": "*"
+        }
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        0
+      ],
+      "id": "da4a0cc1-7160-4cf5-aba1-871ace766679",
+      "name": "Webhook",
+      "webhookId": "4049df5f-7463-49d7-bdb8-3e875472154b"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "512f78e2-ae7e-42ce-aae7-64c1c261e502",
+              "leftValue": "={{ $json.detener_flujo }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        624,
+        48
+      ],
+      "id": "60ec9484-b080-467c-9404-b42e9bd4b248",
+      "name": "¿Emergencia evidente?"
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "={{ $json.respuesta_directa }}\n",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        896,
+        -96
+      ],
+      "id": "c1d37460-5e70-4768-bdc5-f420cc54118a",
+      "name": "Alerta urgente"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "663bcc0a-b87a-4b59-98d1-b01d6acf734f",
+              "name": "conditions",
+              "value": "[   {     \"id\": \"cond_pharyngitis\",     \"matched_symptom_ids\": [\"sym_sore_throat\", \"sym_fever\"],     \"explanation\": \"Coincidencia con dolor de garganta agudo y fiebre moderada.\",     \"description\": \"Inflamación de la faringe generalmente de origen viral.\"   } ]",
+              "type": "array"
+            },
+            {
+              "id": "a8d3ac9a-e23c-4210-aa38-922f4423d4c0",
+              "name": "risk_factors",
+              "value": "[]",
+              "type": "array"
+            },
+            {
+              "id": "4a96fe71-2d12-4810-ac05-3f09fe49d553",
+              "name": "recommendations",
+              "value": "[   \"Mantener hidratación constante y reposo.\",   \"Consultar a un médico si los síntomas empeoran o superan las 48 horas.\" ]",
+              "type": "array"
+            },
+            {
+              "id": "afc3d266-0d3d-4a2e-9477-45c3c461b0f8",
+              "name": "sources",
+              "value": "[   \"MedlinePlus - Faringitis\",   \"Manual MSD\" ]",
+              "type": "array"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        896,
+        64
+      ],
+      "id": "ee27514f-5a5d-45c3-a2a8-090d32ac3047",
+      "name": "cambiar por agente IA"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "7c422580-f717-4641-82dc-d5810f18dc8c",
+              "leftValue": "={{ $('Validar información').first().json.metricas.maxIntensity }} ",
+              "rightValue": 7,
+              "operator": {
+                "type": "number",
+                "operation": "gte"
+              }
+            },
+            {
+              "id": "4cc359d8-df72-4c57-a6bd-138d0f6de257",
+              "leftValue": "={{ $('Validar información').first().json.metricas.hasWorse }} ",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            },
+            {
+              "id": "31fe977a-c9db-4c5e-bed0-09cd34748a0f",
+              "leftValue": "={{ ($json.risk_factors || []).length }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ],
+          "combinator": "or"
+        },
+        "looseTypeValidation": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        1120,
+        64
+      ],
+      "id": "3e863b81-f89e-4443-bbc0-a47a017f0ff9",
+      "name": "¿Riesgo adicional?"
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "={{\n  {\n    ok: true,\n    language: $('Validar información').first().json.language || 'es',\n    emergency: false,\n    urgency: {\n      code: ($json.conditions || []).length === 0 ? 'unknown' : 'yellow',\n      validated: ($json.conditions || []).length > 0,\n      justification: ($('Validar información').first().json.language === 'en')\n        ? 'High symptom intensity, worsening progression, or risk factors requiring prompt medical evaluation.'\n        : 'Intensidad alta de síntomas, evolución desfavorable o factores de riesgo que ameritan valoración médica pronta.',\n      risk_factors: $json.risk_factors || []\n    },\n    conditions: $json.conditions || [],\n    recommendations: $json.recommendations || [],\n    sources: $json.sources || []\n  }\n}}\n",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        1344,
+        48
+      ],
+      "id": "173b8281-64d2-42b4-9d67-16baff25e94e",
+      "name": "Alerta médica"
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "={{\n  {\n    ...$json,\n    disclaimer: ($json.language === 'en')\n      ? 'Preliminary orientation only. Requires professional medical evaluation.'\n      : 'Orientación preliminar. Requiere evaluación médica profesional.'\n  }\n}}\n",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        1648,
+        0
+      ],
+      "id": "94104865-6520-43eb-a21e-0dfed52c8927",
+      "name": "Procesar resultados"
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "={{\n  {\n    ok: true,\n    language: $('Validar información').first().json.language || 'es',\n    emergency: false,\n    urgency: {\n      code: ($json.conditions || []).length === 0\n        ? 'unknown'\n        : (($('Validar información').first().json.metricas?.maxIntensity >= 4 || $('Validar información').first().json.metricas?.hasSame || $('Validar información').first().json.metricas?.hasHistory) ? 'green' : 'white'),\n      validated: ($json.conditions || []).length > 0,\n      justification: ($json.conditions || []).length === 0\n        ? (($('Validar información').first().json.language === 'en') ? 'No matching conditions found in the medical catalog.' : 'No se encontraron coincidencias suficientes en el catálogo médico.')\n        : (($('Validar información').first().json.metricas?.maxIntensity >= 4 || $('Validar información').first().json.metricas?.hasSame || $('Validar información').first().json.metricas?.hasHistory)\n            ? (($('Validar información').first().json.language === 'en') ? 'Moderate symptoms without immediate emergency signs.' : 'Síntomas moderados sin señales de emergencia inmediata.')\n            : (($('Validar información').first().json.language === 'en') ? 'Mild symptoms with favorable progression.' : 'Síntomas leves con evolución favorable y sin factores de riesgo.')),\n      risk_factors: []\n    },\n    conditions: $json.conditions || [],\n    recommendations: $json.recommendations || [],\n    sources: $json.sources || []\n  }\n}}\n",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        1344,
+        192
+      ],
+      "id": "2face11b-f7f9-4598-987a-32556e0be3d1",
+      "name": "Posibles enfermedades"
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [
+        1872,
+        0
+      ],
+      "id": "b5369211-6bf5-483e-b1ea-d1074dcc912d",
+      "name": "Respond to Webhook"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 4
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ ($json.body || $json).action }}",
+                    "rightValue": "catalog",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "id": "cdd6d9d0-4584-4242-8149-dac7773b406a"
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "catalog"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 4
+                },
+                "conditions": [
+                  {
+                    "id": "ec6f6219-2ecc-45eb-8829-f729f9e4c90a",
+                    "leftValue": "={{ ($json.body || $json).action }}",
+                    "rightValue": "interpret",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "interpret"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 4
+                },
+                "conditions": [
+                  {
+                    "id": "a02882fc-52bc-4f29-939a-76bf52013e2c",
+                    "leftValue": "={{ ($json.body || $json).action }}",
+                    "rightValue": "analyze",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals",
+                      "name": "filter.operator.equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "analyze"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.5,
+      "position": [
+        192,
+        -16
+      ],
+      "id": "f1c651f4-8ed0-4d28-8580-5ec87acf0fc6",
+      "name": "Switch"
+    },
+    {
+      "parameters": {
+        "jsCode": "return [{\n  json: {\n    ok: true,\n    symptoms: [\n      { id: \"sym_fever\", es: \"Fiebre\", en: \"Fever\", category: \"general\" },\n      { id: \"sym_headache\", es: \"Dolor de cabeza\", en: \"Headache\", category: \"neurological\" },\n      { id: \"sym_sore_throat\", es: \"Dolor de garganta\", en: \"Sore throat\", category: \"respiratory\" }\n    ],\n    conditions: [\n      { id: \"cond_flu\", es: \"Gripe estacional\", en: \"Seasonal flu\", category: \"respiratory\" },\n      { id: \"cond_pharyngitis\", es: \"Faringitis viral\", en: \"Viral pharyngitis\", category: \"respiratory\" }\n    ]\n  }\n}];\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        416,
+        -144
+      ],
+      "id": "bc1a033b-2bdc-4adb-84c9-05fb80a2cfd3",
+      "name": "Catálogo"
+    },
+    {
+      "parameters": {
+        "jsCode": "const body = $input.first().json.body || $input.first().json;\nconst lang = body.language === \"en\" ? \"en\" : \"es\";\n\nif (body.fictional_data_confirmed !== true) {\n  return [{\n    json: {\n      ok: false,\n      error: lang === \"en\"\n        ? \"Fictional data confirmation is required.\"\n        : \"Debe confirmar el uso de datos ficticios.\"\n    }\n  }];\n}\n\nreturn [{\n  json: {\n    ok: true,\n    detected_language: lang,\n    emergency: false,\n    suggested_symptom_ids: [\"sym_fever\"],\n    unmatched_text: []\n  }\n}];\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        416,
+        0
+      ],
+      "id": "236624ed-49d5-44c2-8356-89b04f40537c",
+      "name": "Interpretar texto"
+    },
+    {
+      "parameters": {
+        "jsCode": "const payload = $input.first().json.body || $input.first().json;\nconst patient = payload.patient || {};\nconst warnings = patient.warning_signs || {};\nconst symptoms = Array.isArray(patient.symptoms) ? patient.symptoms : [];\nconst lang = payload.language || patient.language || \"es\";\n\n// 1. Verificar confirmación de datos ficticios\nif (patient.fictional_data_confirmed !== true) {\n  return [{\n    json: {\n      detener_flujo: true,\n      respuesta_directa: {\n        ok: false,\n        error: lang === \"en\" ? \"Fictional data confirmation is required.\" : \"Debe confirmar el uso de datos ficticios.\"\n      }\n    }\n  }];\n}\n\n// 2. Evaluar señales de alarma (yes / no / unknown)\nconst alarmasActivas = [];\nif (warnings.consciousness === \"yes\") alarmasActivas.push(\"consciousness\");\nif (warnings.breathing === \"yes\") alarmasActivas.push(\"breathing\");\nif (warnings.chest === \"yes\") alarmasActivas.push(\"chest\");\nif (warnings.bleeding === \"yes\") alarmasActivas.push(\"bleeding\");\n\n// 3. Asignar BLUE (Emergencia crítica) o RED (Emergencia) sin consultar IA\nif (alarmasActivas.length > 0) {\n  const esCritica = warnings.consciousness === \"yes\" || alarmasActivas.length >= 2;\n  const colorCode = esCritica ? \"blue\" : \"red\";\n\n  return [{\n    json: {\n      detener_flujo: true,\n      respuesta_directa: {\n        ok: true,\n        language: lang,\n        emergency: true,\n        urgency: {\n          code: colorCode,\n          validated: true,\n          justification: lang === \"en\"\n            ? `Critical warning signs detected: ${alarmasActivas.join(\", \")}.`\n            : `Señales de alarma detectadas: ${alarmasActivas.join(\", \")}.`,\n          risk_factors: alarmasActivas\n        },\n        conditions: [], // La UI exige omitir enfermedades en emergencias\n        recommendations: [\n          lang === \"en\"\n            ? \"Call 911 or go immediately to the nearest emergency service.\"\n            : \"Llame al 911 o acuda de inmediato al servicio de emergencias más cercano.\"\n        ],\n        sources: [\"Criterios de emergencia CUC MedAI / MedlinePlus\"]\n      }\n    }\n  }];\n}\n\n// 4. Si no envió síntomas ni texto adicional -> Asignar UNKNOWN (Gris) sin consultar IA\nconst tieneTextoExtra = (patient.additional_information || \"\").trim().length > 0;\nif (symptoms.length === 0 && !tieneTextoExtra) {\n  return [{\n    json: {\n      detener_flujo: true,\n      respuesta_directa: {\n        ok: true,\n        language: lang,\n        emergency: false,\n        urgency: {\n          code: \"unknown\",\n          validated: false,\n          justification: lang === \"en\"\n            ? \"Insufficient clinical information to provide an orientation.\"\n            : \"Información insuficiente para realizar una orientación preliminar.\",\n          risk_factors: []\n        },\n        conditions: [],\n        recommendations: [\n          lang === \"en\"\n            ? \"Add at least one symptom with duration and intensity.\"\n            : \"Agregue al menos un síntoma con su duración e intensidad.\"\n        ],\n        sources: []\n      }\n    }\n  }];\n}\n\n// 5. Calcular métricas de síntomas para usarlas después de la IA\nlet maxIntensity = 0;\nlet hasWorse = false;\nlet hasSame = false;\n\nfor (const s of symptoms) {\n  const val = Number(s.intensity) || 0;\n  if (val > maxIntensity) maxIntensity = val;\n  if (s.evolution === \"worse\") hasWorse = true;\n  if (s.evolution === \"same\") hasSame = true;\n}\n\nreturn [{\n  json: {\n    detener_flujo: false,\n    language: lang,\n    patient: patient,\n    metricas: {\n      maxIntensity,\n      hasWorse,\n      hasSame,\n      hasHistory: patient.medical_history?.status === \"yes\"\n    }\n  }\n}];\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        416,
+        144
+      ],
+      "id": "9102e188-f0f3-4e07-8300-2265e4c78564",
+      "name": "Validar información"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Switch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "¿Emergencia evidente?": {
+      "main": [
+        [
+          {
+            "node": "Alerta urgente",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "cambiar por agente IA",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "cambiar por agente IA": {
+      "main": [
+        [
+          {
+            "node": "¿Riesgo adicional?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "¿Riesgo adicional?": {
+      "main": [
+        [
+          {
+            "node": "Alerta médica",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Posibles enfermedades",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Alerta urgente": {
+      "main": [
+        [
+          {
+            "node": "Procesar resultados",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Alerta médica": {
+      "main": [
+        [
+          {
+            "node": "Procesar resultados",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Posibles enfermedades": {
+      "main": [
+        [
+          {
+            "node": "Procesar resultados",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Procesar resultados": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Switch": {
+      "main": [
+        [
+          {
+            "node": "Catálogo",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Interpretar texto",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Validar información",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Catálogo": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Interpretar texto": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validar información": {
+      "main": [
+        [
+          {
+            "node": "¿Emergencia evidente?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Respond to Webhook": {
+      "main": [
+        []
+      ]
+    }
   },
-  "active": false
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "a0abfb0c-7a20-44cf-9300-5634c04b7a5e",
+  "meta": {
+    "instanceId": "4f6289fceafcdfdb33b39bd54b2f3927d82af5785bbf75a3bae5e0bef9bea41a"
+  },
+  "nodeGroups": [],
+  "id": "wlw6tSL87YTAhtfz",
+  "tags": []
 }
