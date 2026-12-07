@@ -1,0 +1,359 @@
+
+/* ======================================================
+   CUC MedAI - Estilos generales de la aplicación
+   ====================================================== */
+
+
+/* ======================================================
+   VARIABLES GLOBALES
+   ====================================================== */
+
+:root {
+    color-scheme: light;
+
+    --navy: #102B46;
+    --teal: #0D9488;
+    --teal-dark: #08776e;
+    --mint: #5EEAD4;
+
+    --bg: #F1F5F9;
+    --white: #fff;
+    --text: #24364B;
+    --muted: #526579;
+
+    --line: #dce4eb;
+    --soft: #f4f7fa;
+    --danger: #b91c1c;
+
+    --shadow: 0 12px 38px #102b4610;
+    --radius: 12px;
+
+    font-family: Inter, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+/* ======================================================
+   CONFIGURACIÓN GENERAL
+   ====================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-width: 0;
+    min-height: 100vh;
+
+    color: var(--text);
+    background: var(--bg);
+
+    isolation: isolate;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: .5;
+}
+
+a {
+    color: var(--teal-dark);
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* ======================================================
+   TIPOGRAFÍA
+   ====================================================== */
+
+h1,
+h2,
+h3,
+p {
+    margin: 0;
+}
+
+h1 {
+    font-size: 1.7rem;
+    line-height: 1.25;
+    letter-spacing: -.025em;
+    color: var(--navy);
+}
+
+h2 {
+    font-size: 1.22rem;
+    line-height: 1.4;
+    color: var(--navy);
+}
+
+h3 {
+    font-size: 1rem;
+    color: var(--navy);
+}
+
+p {
+    overflow-wrap: anywhere;
+}
+
+.muted,
+.caption {
+    color: var(--muted);
+    font-size: .875rem;
+}
+
+.caption {
+    font-size: .8rem;
+}
+
+
+/* ======================================================
+   FONDO TECNOLÓGICO ANIMADO
+   ====================================================== */
+
+body {
+    background: linear-gradient(
+        135deg,
+        #F1F5F9,
+        #DCEAF6,
+        #D9EFED,
+        #EDF2F8
+    );
+
+    background-size: 300% 300%;
+    background-attachment: fixed;
+
+    animation: neural-gradient 18s ease infinite;
+}
+
+
+/* Red neuronal interactiva */
+
+#neural-background {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    z-index: -1;
+
+    pointer-events: none;
+}
+
+
+/* Movimiento del degradado */
+
+@keyframes neural-gradient {
+
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+/* ======================================================
+   CONTENEDOR PRINCIPAL
+   ====================================================== */
+
+.shell {
+    position: relative;
+    z-index: 1;
+
+    width: min(100% - 32px, 920px);
+
+    margin: 24px auto;
+    padding: 16px;
+
+    background: white;
+
+    border: 1px solid var(--line);
+    border-radius: 18px;
+
+    box-shadow: var(--shadow);
+}
+
+.main {
+    padding: 22px 2px;
+    min-height: 390px;
+    outline: none !important;
+}
+
+
+/* ======================================================
+   DISTRIBUCIÓN Y ALINEACIÓN
+   ====================================================== */
+
+.stack {
+    display: grid;
+    gap: 14px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.between {
+    justify-content: space-between;
+}
+
+.wrap {
+    flex-wrap: wrap;
+}
+
+.grow {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* ======================================================
+   SEPARADORES
+   ====================================================== */
+
+.section-line {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 4px 0;
+}
+
+
+/* ======================================================
+   PIE DE PÁGINA
+   ====================================================== */
+
+.site-footer {
+    display: grid;
+    gap: 5px;
+
+    padding: 15px 6px 3px;
+
+    border-top: 1px solid var(--line);
+
+    color: var(--muted);
+    font-size: .8rem;
+    text-align: center;
+}
+
+
+/* ======================================================
+   ACCESIBILIDAD
+   ====================================================== */
+
+:focus-visible {
+    outline: 3px solid #0d9488;
+    outline-offset: 3px;
+}
+
+.skip-link {
+    position: absolute;
+
+    left: 12px;
+    top: -100px;
+
+    padding: 10px;
+    background: white;
+
+    z-index: 5;
+}
+
+.skip-link:focus {
+    top: 8px;
+}
+
+.sr-only {
+    position: absolute;
+
+    width: 1px;
+    height: 1px;
+
+    padding: 0;
+    margin: -1px;
+
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+
+    white-space: nowrap;
+    border: 0;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* ======================================================
+   REDUCCIÓN DE MOVIMIENTO
+   ====================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    body {
+        animation: none;
+    }
+}
+
+
+/* ======================================================
+   COMPATIBILIDAD CON DISPOSITIVOS MÓVILES
+   ====================================================== */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        background-attachment: scroll;
+    }
+}
+
+
+/* ======================================================
+   COMPATIBILIDAD CON EXPORTACIÓN A PDF
+   ====================================================== */
+
+@media print {
+
+    #neural-background {
+        display: none !important;
+    }
+
+    body {
+        animation: none !important;
+
+        background: #FFFFFF !important;
+        background-attachment: scroll !important;
+
+        isolation: auto;
+    }
+
+    .shell {
+        z-index: auto;
+    }
+}
